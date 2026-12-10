@@ -92,7 +92,7 @@ export function makeMailTriage(config, ctx) {
     const rows = await list();
     const row = rows.find((r) => r.id === id);
     if (!row) return;
-    await ctx.db.put('emails', Object.assign({}, row, { intent: data.intent, urgency: data.urgency, priority: data.priority, reply: data.reply, tone: tone || row.tone, status: 'triaged', updatedAt: nowIso() }));
+    await ctx.db.update('emails', id, { intent: data.intent, urgency: data.urgency, priority: data.priority, reply: data.reply, tone: tone || row.tone, status: 'triaged', updatedAt: nowIso() });
   }
 
   async function remove(id) { return ctx.db.remove('emails', id); }
