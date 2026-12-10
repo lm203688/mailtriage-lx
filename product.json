@@ -1,0 +1,53 @@
+{
+  "name": "MailTriage",
+  "shortName": "MailTriage",
+  "tagline": "Local customer email triage and reply drafts",
+  "description": "Import email files (EML, CSV or pasted text) and let your own key triage them by intent, urgency and priority, then draft a reply in three tones. Copy or export the drafts and send from your own mailbox. No OAuth, no servers, no accounts, no telemetry.",
+  "theme": "#1e40af",
+  "category": "Productivity",
+  "price": "19",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "mail",
+  "free": { "text": "Triage up to 20 emails per month + manual templates", "aiLimit": "up to 20 AI triage runs per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$19 once" },
+  "features": [
+    "Import email files (.eml, CSV) or paste text — no mailbox connection",
+    "AI triage: customer intent, urgency and priority",
+    "Reply drafts in three tones (formal, friendly, urgent)",
+    "Copy a draft or export the triage list as CSV",
+    "You send from your own mailbox (v1 does not send email)",
+    "No OAuth, no account linking"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "Local by default (IndexedDB)" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Import", "value": "EML / CSV / pasted text" },
+    { "label": "Price", "value": "$19 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "MailTriage vs email productivity SaaS",
+    "headers": ["MailTriage", "Email SaaS"],
+    "rows": [
+      ["$19 once", "$25+/per member per month"],
+      ["Import files, local, no OAuth", "Connects your mailbox (cloud)"],
+      ["BYOK AI drafts", "Built-in cloud AI"]
+    ]
+  },
+  "faq": [
+    { "q": "Does it connect to my mailbox?", "a": "No. v1 imports email files (EML or CSV) or pasted text. You send drafts from your own mailbox; we never connect or store your account." },
+    { "q": "Where are my emails stored?", "a": "On your device in IndexedDB. Nothing is uploaded to us; AI sends only the current email from your browser to your provider." },
+    { "q": "Does it use AI?", "a": "Optionally — triage and reply drafts with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "What does Pro cost?", "a": "$19 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + file-based import (no mailbox access) + BYOK triage and reply drafts for small support teams.",
+  "keywords": ["email", "triage", "customer support", "reply", "draft", "inbox", "small business", "helpdesk", "local", "privacy"],
+  "jsonldType": "SoftwareApplication",
+  "social": "MailTriage: local customer email triage and reply drafts, $19 once, no OAuth.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "ReviewKit (review summaries and replies)", "url": "", "note": "link added at release" },
+    { "name": "HelpKit (FAQ and knowledge base)", "url": "", "note": "link added at release" }
+  ]
+}
